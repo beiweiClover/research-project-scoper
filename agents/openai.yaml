@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Project Scoper"
+  short_description: "Scope focused research projects"
+  default_prompt: "Use $research-project-scoper to scope a computational drug design research topic from researcher-provided PDFs."

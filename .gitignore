@@ -1,0 +1,64 @@
+# Researcher-provided papers and copyrighted full text
+*.pdf
+*.PDF
+papers/
+paper/
+pdfs/
+fulltext/
+full-text/
+corpus/
+literature/
+anchors/
+supplementary-papers/
+extracted-text/
+
+# Project-specific scientific data and generated outputs
+data/
+datasets/
+raw-data/
+processed-data/
+private-data/
+results/
+outputs/
+reports/
+figures/
+tables/
+workspace/
+workdir/
+projects/
+background-review.md
+project-charter*.md
+research-plan*.md
+experiment-plan*.md
+
+# Credentials and local environment files
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*token*
+*secret*
+credentials*
+cookies*
+
+# Python caches and temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.log
+
+# Cloned third-party repositories and external code drops
+third_party/
+third-party/
+external/
+vendor/
+repos/
+clones/
